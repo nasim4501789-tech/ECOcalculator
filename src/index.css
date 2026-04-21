@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-float: float 3s ease-in-out infinite;
+  --animate-wave: wave 2s linear infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+
+  @keyframes wave {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+}
+
+@layer utilities {
+  .chart-bar {
+    transition: width 1s ease-in-out;
+  }
+  .chart-arc {
+    transition: stroke-dasharray 1s ease-in-out;
+  }
+}
